@@ -1,0 +1,44 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld items" : {
+      "localizations" : {
+        "en" : { "variations" : { "plural" : {
+          "one" : { "stringUnit" : { "state" : "translated", "value" : "%lld item" } },
+          "other" : { "stringUnit" : { "state" : "translated", "value" : "%lld items" } } } } },
+        "fr" : { "variations" : { "plural" : {
+          "one" : { "stringUnit" : { "state" : "translated", "value" : "Un article" } },
+          "other" : { "stringUnit" : { "state" : "translated", "value" : "%lld articles" } } } } },
+        "de" : { "variations" : { "plural" : {
+          "one" : { "stringUnit" : { "state" : "translated", "value" : "%lld Artikel" } },
+          "other" : { "stringUnit" : { "state" : "translated", "value" : "%@ Artikel" } } } } }
+      }
+    },
+    "Hello, %@! You have %lld new messages." : {
+      "localizations" : {
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bonjour %1$@ ! Vous avez %2$lld nouveaux messages." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hallo %@! Du hast neue Nachrichten." } }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages" } },
+        "de" : { "stringUnit" : { "state" : "needs_review", "value" : "Einstellungen" } }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "fr" : { "stringUnit" : { "state" : "new", "value" : "" } }
+      }
+    },
+    "Old onboarding title" : { "extractionState" : "stale" },
+    "GitHub" : { "shouldTranslate" : false },
+    "Saved %.1f%% of your battery" : {
+      "localizations" : {
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%.1f %% de batterie économisée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%d %% Akku gespart" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
